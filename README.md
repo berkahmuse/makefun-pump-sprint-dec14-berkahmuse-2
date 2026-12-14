@@ -1,5 +1,10 @@
 # Launch-shape scalp bot — Pump.fun 6H Paper Sprint (Dec 14)
 
+
+[![make.fun](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2/berkahmuse/makefun-pump-sprint-dec14-berkahmuse-2/rank.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2/berkahmuse/makefun-pump-sprint-dec14-berkahmuse-2/reward.svg)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2)
+
 Deterministic paper-trading bot for make.fun's `pumpfun-replay/v2`
 (competition `u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2`, ranked by net PnL,
 10 SOL paper capital, top 10 beating the hold-cash baseline paid).
